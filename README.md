@@ -1,2 +1,3 @@
-# lago-sereno
-Lago Sereno - descargas y actualizaciones del juego
+# The Pixelated Sea
+
+Descarga: https://github.com/TghepatoYT/lago-sereno/releases/latest/download/Instalar-ThePixelatedSea.exe
