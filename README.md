@@ -1,3 +1,5 @@
 # The Pixelated Sea
 
-Beta (aún no está abierta)
+Descarga para PC: https://github.com/TghepatoYT/lago-sereno/releases/latest/download/Instalar-ThePixelatedSea.exe
+
+Descarga para Android: https://github.com/TghepatoYT/lago-sereno/releases/latest/download/ThePixelatedSea.apk
