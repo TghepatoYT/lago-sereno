@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Pixelated Sea · Descarga oficial</title>
-<meta name="description" content="The Pixelated Sea: aventura pirata en pixel art. Descárgalo gratis para PC (Windows) y Android.">
+<meta name="description" content="The Pixelated Sea: aventura pirata en pixel art. Descárgalo gratis para PC (Windows y Linux) y Android.">
 <meta property="og:title" content="The Pixelated Sea · Descarga oficial">
-<meta property="og:description" content="Aventura pirata en pixel art. Gratis para PC y Android.">
+<meta property="og:description" content="Aventura pirata en pixel art. Gratis para PC, Linux y Android.">
 <meta property="og:image" content="img/portada.jpg">
 <link rel="icon" href="img/icono.png">
 <style>
@@ -43,13 +43,15 @@ nav .links a:hover { color: var(--oro); }
 .chips { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
 .chip { font-size: 13px; padding: 4px 12px; background: #1a2d5c; border: 3px solid var(--tinta); }
 /* botones de descarga */
-.descargas { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin: 22px auto 10px; max-width: 760px; }
+.descargas { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin: 22px auto 10px; max-width: 1060px; }
 .btn { display: flex; align-items: center; gap: 16px; padding: 18px 22px; text-decoration: none; color: var(--tinta); background: var(--oro);
   border: 5px solid var(--tinta); box-shadow: inset -6px -6px 0 var(--oro2), inset 6px 6px 0 #fff2a8, 8px 8px 0 var(--tinta); transition: transform .08s; }
 .btn:hover { transform: translate(-2px, -2px); box-shadow: inset -6px -6px 0 var(--oro2), inset 6px 6px 0 #fff2a8, 10px 10px 0 var(--tinta); }
 .btn:active { transform: translate(4px, 4px); box-shadow: inset -6px -6px 0 var(--oro2), inset 6px 6px 0 #fff2a8, 2px 2px 0 var(--tinta); }
 .btn.android { background: #6ad85a; box-shadow: inset -6px -6px 0 #3a9a30, inset 6px 6px 0 #c8ffb0, 8px 8px 0 var(--tinta); }
 .btn.android:hover { box-shadow: inset -6px -6px 0 #3a9a30, inset 6px 6px 0 #c8ffb0, 10px 10px 0 var(--tinta); }
+.btn.linux { background: #7cc4f0; box-shadow: inset -6px -6px 0 #3a86c0, inset 6px 6px 0 #d0f0ff, 8px 8px 0 var(--tinta); }
+.btn.linux:hover { box-shadow: inset -6px -6px 0 #3a86c0, inset 6px 6px 0 #d0f0ff, 10px 10px 0 var(--tinta); }
 .btn svg { width: 46px; height: 46px; flex: none; shape-rendering: crispEdges; }
 .btn .t1 { font-size: 22px; display: block; }
 .btn .t2 { font-size: 13px; display: block; opacity: .8; }
@@ -93,7 +95,7 @@ footer { text-align: center; font-size: 12px; color: #6a7fa8; padding: 30px 0 14
   <img class="cover" src="img/portada.jpg" alt="The Pixelated Sea">
   <h1 class="oculto">The Pixelated Sea</h1>
   <p class="sub">Navega, pelea y conquista un archipiélago pirata en pixel art</p>
-  <div class="chips"><span class="chip">Gratis</span><span class="chip">PC y Android</span><span class="chip">Multijugador</span><span class="chip">Beta</span></div>
+  <div class="chips"><span class="chip">Gratis</span><span class="chip">PC, Linux y Android</span><span class="chip">Multijugador</span><span class="chip">Beta</span></div>
   <div class="descargas">
     <a class="btn" href="https://github.com/TghepatoYT/lago-sereno/releases/latest/download/Instalar-ThePixelatedSea.exe">
       <svg viewBox="0 0 16 16"><path fill="#0c0a14" d="M1 2h6v5H1zM8 1h7v6H8zM1 8h6v5H1zM8 8h7v7H8z"/></svg>
@@ -102,6 +104,10 @@ footer { text-align: center; font-size: 12px; color: #6a7fa8; padding: 30px 0 14
     <a class="btn android" href="https://github.com/TghepatoYT/lago-sereno/releases/latest/download/ThePixelatedSea.apk">
       <svg viewBox="0 0 16 16"><path fill="#0c0a14" d="M4 1h1v1h6V1h1v1h1v2H3V2h1zM6 3h1v1H6zm3 0h1v1H9zM3 5h10v6h-2v3H9v-3H7v3H5v-3H3zM1 5h1v5H1zm13 0h1v5h-1z"/></svg>
       <span><span class="t1">Descargar para Android</span><span class="t2">Archivo APK · móviles y tabletas</span></span>
+    </a>
+    <a class="btn linux" href="https://github.com/TghepatoYT/lago-sereno/releases/latest/download/ThePixelatedSea-linux.tar.gz">
+      <svg viewBox="0 0 16 16"><path fill="#0c0a14" d="M1 2h14v12H1zM3 4v8h10V4zM4 5h2v1h1v1h1v2H7v1H6v1H4v-1h1V9h1V7H5V6H4zM8 10h4v1H8z"/></svg>
+      <span><span class="t1">Descargar para Linux</span><span class="t2">64 bits · PC y Steam Deck (se actualiza solo)</span></span>
     </a>
   </div>
   <p class="nota">Siempre descargas la última versión. El juego te avisa cuando hay una nueva.</p>
@@ -148,6 +154,11 @@ footer { text-align: center; font-size: 12px; color: #6a7fa8; padding: 30px 0 14
       <li>Pulsa «Descargar para Android» desde el móvil.</li>
       <li>Abre el archivo APK. Si te lo pide, permite «Instalar apps desconocidas» para tu navegador.</li>
       <li>Pulsa «Instalar» y abre The Pixelated Sea.</li>
+    </ol></div>
+    <div class="caja"><h3>En Linux</h3><ol class="pasos">
+      <li>Pulsa «Descargar para Linux» y descomprime el archivo.</li>
+      <li>Abre «ThePixelatedSea.x86_64». Si no se abre, permite «Ejecutar como programa» en sus propiedades.</li>
+      <li>El juego te avisa cuando hay una versión nueva y se actualiza desde el menú.</li>
     </ol></div>
   </div>
 </div></section>
