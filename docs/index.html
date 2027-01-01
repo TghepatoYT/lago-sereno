@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Pixelated Sea · Descarga oficial</title>
-<meta name="description" content="The Pixelated Sea: aventura pirata en pixel art. Descárgalo gratis para PC (Windows, Mac y Linux) y Android.">
-<meta property="og:title" content="The Pixelated Sea · Descarga oficial">
-<meta property="og:description" content="Aventura pirata en pixel art. Gratis para PC, Mac, Linux y Android.">
+<title>The Pixelated Sea · Página oficial</title>
+<meta name="description" content="The Pixelated Sea: aventura pirata en pixel art. La beta está cerrada: toda la información, en el Discord oficial.">
+<meta property="og:title" content="The Pixelated Sea · Página oficial">
+<meta property="og:description" content="La beta está cerrada. Toda la información, en el Discord oficial.">
 <meta property="og:image" content="img/portada.jpg">
 <link rel="icon" href="img/icono.png">
 <style>
@@ -42,21 +42,12 @@ nav .links a:hover { color: var(--oro); }
 .hero p.sub { font-size: clamp(15px, 2.4vw, 20px); color: var(--gris); margin-top: 10px; }
 .chips { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
 .chip { font-size: 13px; padding: 4px 12px; background: #1a2d5c; border: 3px solid var(--tinta); }
-/* botones de descarga */
-.descargas { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin: 22px auto 10px; max-width: 760px; }
-.btn { display: flex; align-items: center; gap: 16px; padding: 18px 22px; text-decoration: none; color: var(--tinta); background: var(--oro);
-  border: 5px solid var(--tinta); box-shadow: inset -6px -6px 0 var(--oro2), inset 6px 6px 0 #fff2a8, 8px 8px 0 var(--tinta); transition: transform .08s; }
-.btn:hover { transform: translate(-2px, -2px); box-shadow: inset -6px -6px 0 var(--oro2), inset 6px 6px 0 #fff2a8, 10px 10px 0 var(--tinta); }
-.btn:active { transform: translate(4px, 4px); box-shadow: inset -6px -6px 0 var(--oro2), inset 6px 6px 0 #fff2a8, 2px 2px 0 var(--tinta); }
-.btn.android { background: #6ad85a; box-shadow: inset -6px -6px 0 #3a9a30, inset 6px 6px 0 #c8ffb0, 8px 8px 0 var(--tinta); }
-.btn.android:hover { box-shadow: inset -6px -6px 0 #3a9a30, inset 6px 6px 0 #c8ffb0, 10px 10px 0 var(--tinta); }
-.btn.linux { background: #7cc4f0; box-shadow: inset -6px -6px 0 #3a86c0, inset 6px 6px 0 #d0f0ff, 8px 8px 0 var(--tinta); }
-.btn.linux:hover { box-shadow: inset -6px -6px 0 #3a86c0, inset 6px 6px 0 #d0f0ff, 10px 10px 0 var(--tinta); }
-.btn.mac { background: #dfe3ec; box-shadow: inset -6px -6px 0 #8d94a8, inset 6px 6px 0 #ffffff, 8px 8px 0 var(--tinta); }
-.btn.mac:hover { box-shadow: inset -6px -6px 0 #8d94a8, inset 6px 6px 0 #ffffff, 10px 10px 0 var(--tinta); }
-.btn svg { width: 46px; height: 46px; flex: none; shape-rendering: crispEdges; }
-.btn .t1 { font-size: 22px; display: block; }
-.btn .t2 { font-size: 13px; display: block; opacity: .8; }
+/* aviso de beta cerrada */
+.chip.cerrada { background: #b8303a; }
+.cierre { max-width: 640px; margin: 26px auto 10px; }
+.cierre h2 { margin-bottom: 10px; }
+.cierre p { margin-bottom: 18px; }
+.cierre .nota { margin: 14px 0 0; }
 .nota { font-size: 13px; color: var(--gris); text-align: center; margin-top: 14px; }
 /* secciones */
 section { padding: 44px 0; }
@@ -71,11 +62,6 @@ h2 { font-size: clamp(22px, 4vw, 32px); color: var(--oro); text-shadow: 3px 3px 
 .galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
 .galeria img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border: 4px solid var(--tinta); box-shadow: 0 0 0 3px #2a4a8a; cursor: zoom-in; transition: transform .1s; }
 .galeria img:hover { transform: scale(1.02); }
-.pasos { counter-reset: p; display: grid; gap: 12px; }
-.pasos li { list-style: none; counter-increment: p; font-size: 15px; padding-left: 44px; position: relative; }
-.pasos li::before { content: counter(p); position: absolute; left: 0; top: -2px; width: 30px; height: 30px; display: grid; place-items: center; background: var(--oro); color: var(--tinta); border: 3px solid var(--tinta); }
-.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 22px; }
-.dos h3 { color: var(--oro); margin-bottom: 12px; }
 .discord { display: inline-flex; align-items: center; gap: 12px; padding: 14px 22px; background: #5865f2; color: #fff; text-decoration: none; font-size: 18px; border: 5px solid var(--tinta); box-shadow: 6px 6px 0 var(--tinta); }
 .discord:hover { transform: translate(-2px, -2px); }
 footer { text-align: center; font-size: 12px; color: #6a7fa8; padding: 30px 0 140px; }
@@ -83,40 +69,30 @@ footer { text-align: center; font-size: 12px; color: #6a7fa8; padding: 30px 0 14
 .visor { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: none; place-items: center; z-index: 50; cursor: zoom-out; }
 .visor.on { display: grid; }
 .visor img { max-width: 94vw; max-height: 90vh; border: 5px solid var(--tinta); }
-@media (max-width: 600px) { nav .links { display: none; } .btn .t1 { font-size: 19px; } }
+@media (max-width: 600px) { nav .links { display: none; } }
 </style>
 </head>
 <body>
 <div class="olas"></div>
 <nav><div class="wrap">
   <a class="logo" href="#"><img src="img/icono.png" alt="">The Pixelated Sea</a>
-  <div class="links"><a href="#descargar">Descargar</a><a href="#trailer">Tráiler</a><a href="#juego">El juego</a><a href="#instalar">Instalar</a><a href="https://discord.gg/gzWQvcgzUy" target="_blank" rel="noopener">Discord</a></div>
+  <div class="links"><a href="#trailer">Tráiler</a><a href="#juego">El juego</a><a href="https://discord.gg/gzWQvcgzUy" target="_blank" rel="noopener">Discord</a></div>
 </div></nav>
 
-<header class="hero" id="descargar"><div class="wrap">
+<header class="hero"><div class="wrap">
   <img class="cover" src="img/portada.jpg" alt="The Pixelated Sea">
   <h1 class="oculto">The Pixelated Sea</h1>
   <p class="sub">Navega, pelea y conquista un archipiélago pirata en pixel art</p>
-  <div class="chips"><span class="chip">Gratis</span><span class="chip">PC, Mac, Linux y Android</span><span class="chip">Multijugador</span><span class="chip">Beta</span></div>
-  <div class="descargas">
-    <a class="btn" href="https://github.com/TghepatoYT/lago-sereno/releases/latest/download/Instalar-ThePixelatedSea.exe">
-      <svg viewBox="0 0 16 16"><path fill="#0c0a14" d="M1 2h6v5H1zM8 1h7v6H8zM1 8h6v5H1zM8 8h7v7H8z"/></svg>
-      <span><span class="t1">Descargar para PC</span><span class="t2">Windows · instalador (se actualiza solo)</span></span>
+  <div class="chips"><span class="chip">Gratis</span><span class="chip">PC, Mac, Linux y Android</span><span class="chip">Multijugador</span><span class="chip cerrada">Beta cerrada</span></div>
+  <div class="caja cierre">
+    <h2>La beta está cerrada</h2>
+    <p>Gracias a todos los que la jugaron. Para más información, entra en nuestro Discord: ahí avisaremos cuando abramos.</p>
+    <a class="discord" href="https://discord.gg/gzWQvcgzUy" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" width="28" height="28"><path fill="#fff" d="M3 3h3v1h4V3h3v1h1v2h1v6h-1v1h-2v-1h-1v1H5v-1H4v1H2v-1H1V6h1V4h1zm2 5v2h2V8zm4 0v2h2V8z"/></svg>
+      Entrar al Discord
     </a>
-    <a class="btn android" href="https://github.com/TghepatoYT/lago-sereno/releases/latest/download/ThePixelatedSea.apk">
-      <svg viewBox="0 0 16 16"><path fill="#0c0a14" d="M4 1h1v1h6V1h1v1h1v2H3V2h1zM6 3h1v1H6zm3 0h1v1H9zM3 5h10v6h-2v3H9v-3H7v3H5v-3H3zM1 5h1v5H1zm13 0h1v5h-1z"/></svg>
-      <span><span class="t1">Descargar para Android</span><span class="t2">Archivo APK · móviles y tabletas</span></span>
-    </a>
-    <a class="btn linux" href="https://github.com/TghepatoYT/lago-sereno/releases/latest/download/ThePixelatedSea-linux.tar.gz">
-      <svg viewBox="0 0 16 16"><path fill="#0c0a14" d="M1 2h14v12H1zM3 4v8h10V4zM4 5h2v1h1v1h1v2H7v1H6v1H4v-1h1V9h1V7H5V6H4zM8 10h4v1H8z"/></svg>
-      <span><span class="t1">Descargar para Linux</span><span class="t2">64 bits · PC y Steam Deck (se actualiza solo)</span></span>
-    </a>
-    <a class="btn mac" href="https://github.com/TghepatoYT/lago-sereno/releases/latest/download/ThePixelatedSea-mac.zip">
-      <svg viewBox="0 0 16 16"><path fill="#0c0a14" d="M2 2h12v9H2zM4 4v5h8V4zM0 12h16v2H0z"/></svg>
-      <span><span class="t1">Descargar para Mac</span><span class="t2">Intel y Apple M1 o posterior (se actualiza solo)</span></span>
-    </a>
+    <p class="nota">discord.gg/gzWQvcgzUy</p>
   </div>
-  <p class="nota">Siempre descargas la última versión. El juego te avisa cuando hay una nueva.</p>
 </div></header>
 
 <section id="trailer"><div class="wrap">
@@ -148,50 +124,22 @@ footer { text-align: center; font-size: 12px; color: #6a7fa8; padding: 30px 0 14
   </div>
 </div></section>
 
-<section id="instalar"><div class="wrap">
-  <h2>Cómo instalar</h2>
-  <div class="dos">
-    <div class="caja"><h3>En PC (Windows)</h3><ol class="pasos">
-      <li>Pulsa «Descargar para PC».</li>
-      <li>Abre el archivo descargado. Si Windows avisa, pulsa «Más información» y «Ejecutar de todas formas».</li>
-      <li>Se crea un acceso directo en el escritorio. El juego se actualiza solo cada vez que lo abres.</li>
-    </ol></div>
-    <div class="caja"><h3>En Android</h3><ol class="pasos">
-      <li>Pulsa «Descargar para Android» desde el móvil.</li>
-      <li>Abre el archivo APK. Si te lo pide, permite «Instalar apps desconocidas» para tu navegador.</li>
-      <li>Pulsa «Instalar» y abre The Pixelated Sea.</li>
-    </ol></div>
-    <div class="caja"><h3>En Linux</h3><ol class="pasos">
-      <li>Pulsa «Descargar para Linux» y descomprime el archivo.</li>
-      <li>Abre «ThePixelatedSea.x86_64». Si no se abre, permite «Ejecutar como programa» en sus propiedades.</li>
-      <li>El juego te avisa cuando hay una versión nueva y se actualiza desde el menú.</li>
-    </ol></div>
-    <div class="caja"><h3>En Mac</h3><ol class="pasos">
-      <li>Pulsa «Descargar para Mac», descomprime el archivo y mueve el juego a Aplicaciones.</li>
-      <li>Ábrelo. La primera vez el Mac dirá que no puede verificarlo: cierra el aviso.</li>
-      <li>Entra en Ajustes del Sistema &gt; Privacidad y seguridad, baja y pulsa «Abrir igualmente». Solo hace falta una vez.</li>
-    </ol></div>
-  </div>
-</div></section>
-
 <section id="comunidad"><div class="wrap" style="text-align:center">
   <h2>Únete a la comunidad</h2>
-  <p style="color:var(--gris);margin-bottom:20px">Novedades, ayuda y partidas con otros jugadores.</p>
+  <p style="color:var(--gris);margin-bottom:20px">Novedades, ayuda y la fecha de apertura, antes que nadie.</p>
   <a class="discord" href="https://discord.gg/gzWQvcgzUy" target="_blank" rel="noopener">
     <svg viewBox="0 0 16 16" width="28" height="28"><path fill="#fff" d="M3 3h3v1h4V3h3v1h1v2h1v6h-1v1h-2v-1h-1v1H5v-1H4v1H2v-1H1V6h1V4h1zm2 5v2h2V8zm4 0v2h2V8z"/></svg>
     Entrar al Discord
   </a>
 </div></section>
 
-<footer>The Pixelated Sea · Lordpato Industry · Juego en beta</footer>
+<footer>The Pixelated Sea · Lordpato Industry · Beta cerrada</footer>
 <div class="visor" id="visor"><img alt=""></div>
 <script>
 // ver capturas en grande
 const visor = document.getElementById('visor');
 document.querySelectorAll('.galeria img').forEach(i => i.onclick = () => { visor.querySelector('img').src = i.src; visor.classList.add('on'); });
 visor.onclick = () => visor.classList.remove('on');
-// en el móvil, el botón de Android va primero
-if (/android/i.test(navigator.userAgent)) { const d = document.querySelector('.descargas'); d.prepend(d.querySelector('.android')); }
 </script>
 </body>
 </html>
